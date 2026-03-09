@@ -4,12 +4,14 @@ import { Command } from "commander";
 import { devCommand } from "./dev.js";
 import { initCommand } from "./init.js";
 
+declare const __PKG_VERSION__: string;
+
 const program = new Command();
 
 program
   .name("dspyground")
   .description("DSPyGround - Optimize and test your AI agents")
-  .version("0.1.0");
+  .version(__PKG_VERSION__);
 
 program
   .command("init")
